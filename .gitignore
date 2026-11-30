@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+build/
+dist/
+# data, checkpoints and outputs (see DATA.md / README.md)
+data/
+checkpoints/
+runs/
+eval/
+samples/
+logs/
+*.pt
+*.npz
+*.npy
+*.ply
+.env
+.DS_Store

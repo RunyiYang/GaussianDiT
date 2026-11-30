@@ -1,0 +1,44 @@
+{
+ "seed": 0,
+ "total_updates": 220000,
+ "ckpt_every": 1000,
+ "keep_every": 10000,
+ "log_every": 50,
+ "val_every": 5000,
+ "val_scenes": 13,
+ "data": {
+  "train": "data/latents/packed/train",
+  "val": "data/latents/packed/val",
+  "batch_tokens": 20480,
+  "max_tokens": 4096,
+  "random_phase": true,
+  "workers": 4,
+  "accum": 1
+ },
+ "context": {
+  "p_half": 0.25,
+  "p_box": 0.15
+ },
+ "optim": {
+  "lr": 0.0002,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "weight_decay": 0.0,
+  "eps": 1e-08,
+  "warmup": 2000,
+  "schedule": "constant",
+  "min_lr_factor": 0.1,
+  "grad_clip": 1.0,
+  "ema": 0.9999
+ },
+ "model": {
+  "token_dim": 4104,
+  "width": 1024,
+  "depth": 16,
+  "head_dim": 64,
+  "t_shift": 6.0,
+  "flag_weight": 16.0
+ }
+}

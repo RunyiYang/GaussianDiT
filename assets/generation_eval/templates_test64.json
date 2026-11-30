@@ -1,0 +1,1671 @@
+{
+ "packed": "data/latents/packed/test",
+ "n": 64,
+ "max_tokens": 4096,
+ "templates": [
+  {
+   "i": 0,
+   "source_id": "arkitscenes_42444716",
+   "domain": "ARKitScenes",
+   "box_lo": [
+    -2.88,
+    -4.48,
+    -1.6
+   ],
+   "box_hi": [
+    2.88,
+    4.4799999999999995,
+    2.24
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -1.2853030736496898,
+    "corner": -2.88,
+    "known_frac_tokens": 0.7777777777777778,
+    "known_frac_cells": 0.8976908274534958
+   },
+   "tokens": 756,
+   "cells": 3118
+  },
+  {
+   "i": 14,
+   "source_id": "arkitscenes_43828460",
+   "domain": "ARKitScenes",
+   "box_lo": [
+    -3.84,
+    -4.48,
+    -1.6
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    4.4799999999999995,
+    2.24
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 3.5199999809265137,
+    "corner": -4.48,
+    "known_frac_tokens": 0.35714285714285715,
+    "known_frac_cells": 0.5645100264850549
+   },
+   "tokens": 1008,
+   "cells": 2643
+  },
+  {
+   "i": 29,
+   "source_id": "arkitscenes_47115362",
+   "domain": "ARKitScenes",
+   "box_lo": [
+    -3.84,
+    -5.12,
+    -1.6
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    5.12,
+    2.24
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 1.600000023841858,
+    "corner": -3.84,
+    "known_frac_tokens": 0.16666666666666666,
+    "known_frac_cells": 0.20684736091298145
+   },
+   "tokens": 1152,
+   "cells": 3505
+  },
+  {
+   "i": 44,
+   "source_id": "arkitscenes_47334130",
+   "domain": "ARKitScenes",
+   "box_lo": [
+    -2.88,
+    -2.24,
+    -1.6
+   ],
+   "box_hi": [
+    2.88,
+    2.24,
+    2.24
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 4.159999847412109,
+    "corner": -2.88,
+    "known_frac_tokens": 0.6666666666666666,
+    "known_frac_cells": 0.8211077844311377
+   },
+   "tokens": 378,
+   "cells": 1336
+  },
+  {
+   "i": 59,
+   "source_id": "hypersim_ai_008_007",
+   "domain": "Hypersim",
+   "box_lo": [
+    -8.0,
+    -12.16,
+    -1.28
+   ],
+   "box_hi": [
+    4.8,
+    0.6399999999999997,
+    5.12
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 14.399999618530273,
+    "corner": -16.96,
+    "known_frac_tokens": 0.4,
+    "known_frac_cells": 0.36100861008610086
+   },
+   "tokens": 4000,
+   "cells": 13008
+  },
+  {
+   "i": 74,
+   "source_id": "hypersim_ai_024_005",
+   "domain": "Hypersim",
+   "box_lo": [
+    -1.2800000000000002,
+    -50.239999999999995,
+    -1.6
+   ],
+   "box_hi": [
+    3.2,
+    -36.16,
+    15.040000000000001
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -27.84000015258789,
+    "corner": -70.08000000000001,
+    "known_frac_tokens": 0.4090909090909091,
+    "known_frac_cells": 0.4244831898771426
+   },
+   "tokens": 4004,
+   "cells": 13593
+  },
+  {
+   "i": 88,
+   "source_id": "hypersim_ai_041_004",
+   "domain": "Hypersim",
+   "box_lo": [
+    -4.16,
+    -9.600000000000001,
+    -1.6
+   ],
+   "box_hi": [
+    3.5200000000000005,
+    17.28,
+    3.5199999999999996
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 6.71999979019165,
+    "corner": -4.8,
+    "known_frac_tokens": 0.75,
+    "known_frac_cells": 0.7290462969910707
+   },
+   "tokens": 4032,
+   "cells": 26654
+  },
+  {
+   "i": 103,
+   "source_id": "interiorgs_0040_839882",
+   "domain": "InteriorGS",
+   "box_lo": [
+    2.5599999999999996,
+    -0.3200000000000003,
+    1.5999999999999999
+   ],
+   "box_hi": [
+    11.52,
+    11.84,
+    11.200000000000001
+   ],
+   "floor_z": 1.9200000000000002,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -18.239999771118164,
+    "corner": -10.879999999999999,
+    "known_frac_tokens": 0.42857142857142855,
+    "known_frac_cells": 0.39850892468437094
+   },
+   "tokens": 3990,
+   "cells": 18376
+  },
+  {
+   "i": 118,
+   "source_id": "interiorgs_0169_840096",
+   "domain": "InteriorGS",
+   "box_lo": [
+    -7.36,
+    -4.16,
+    -0.32000000000000006
+   ],
+   "box_hi": [
+    4.8,
+    6.080000000000001,
+    6.72
+   ],
+   "floor_z": 0.0,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -3.5199999809265137,
+    "corner": -4.16,
+    "known_frac_tokens": 0.625,
+    "known_frac_cells": 0.6631132722398853
+   },
+   "tokens": 3344,
+   "cells": 16041
+  },
+  {
+   "i": 133,
+   "source_id": "interiorgs_0318_840523",
+   "domain": "InteriorGS",
+   "box_lo": [
+    -6.4,
+    -5.76,
+    6.72
+   ],
+   "box_hi": [
+    8.32,
+    4.4799999999999995,
+    13.760000000000002
+   ],
+   "floor_z": 7.04,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 8.0,
+    "corner": -7.04,
+    "known_frac_tokens": 0.625,
+    "known_frac_cells": 0.6404890779045042
+   },
+   "tokens": 4048,
+   "cells": 20692
+  },
+  {
+   "i": 148,
+   "source_id": "interiorgs_0458_840515",
+   "domain": "InteriorGS",
+   "box_lo": [
+    -5.76,
+    -4.8,
+    0.0
+   ],
+   "box_hi": [
+    7.04,
+    6.080000000000001,
+    7.680000000000001
+   ],
+   "floor_z": 0.32000000000000006,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 8.640000343322754,
+    "corner": -8.96,
+    "known_frac_tokens": 0.4,
+    "known_frac_cells": 0.4009433962264151
+   },
+   "tokens": 4080,
+   "cells": 23744
+  },
+  {
+   "i": 162,
+   "source_id": "interiorgs_0600_841164",
+   "domain": "InteriorGS",
+   "box_lo": [
+    -6.08,
+    -6.4,
+    5.4399999999999995
+   ],
+   "box_hi": [
+    4.8,
+    5.12,
+    13.760000000000002
+   ],
+   "floor_z": 5.76,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -6.079999923706055,
+    "corner": -7.36,
+    "known_frac_tokens": 0.5294117647058824,
+    "known_frac_cells": 0.566364126527678
+   },
+   "tokens": 3978,
+   "cells": 22256
+  },
+  {
+   "i": 177,
+   "source_id": "interiorgs_0727_841576",
+   "domain": "InteriorGS",
+   "box_lo": [
+    -6.4,
+    -4.16,
+    0.6399999999999999
+   ],
+   "box_hi": [
+    6.3999999999999995,
+    7.36,
+    7.680000000000001
+   ],
+   "floor_z": 0.9600000000000002,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -8.0,
+    "corner": -7.36,
+    "known_frac_tokens": 0.5555555555555556,
+    "known_frac_cells": 0.5799528807025058
+   },
+   "tokens": 3960,
+   "cells": 23345
+  },
+  {
+   "i": 192,
+   "source_id": "interiorgs_0874_841801",
+   "domain": "InteriorGS",
+   "box_lo": [
+    -7.68,
+    -6.720000000000001,
+    -0.64
+   ],
+   "box_hi": [
+    8.32,
+    4.8,
+    5.12
+   ],
+   "floor_z": -0.32000000000000006,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 13.119999885559082,
+    "corner": -8.96,
+    "known_frac_tokens": 0.72,
+    "known_frac_cells": 0.7709446055241874
+   },
+   "tokens": 4050,
+   "cells": 19659
+  },
+  {
+   "i": 207,
+   "source_id": "mp3d_5ZKStnWn8Zo_00",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.16,
+    -10.56,
+    -0.64
+   ],
+   "box_hi": [
+    4.8,
+    6.080000000000001,
+    6.3999999999999995
+   ],
+   "floor_z": -0.32000000000000006,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 12.479999542236328,
+    "corner": -11.84,
+    "known_frac_tokens": 0.6538461538461539,
+    "known_frac_cells": 0.6622111820834319
+   },
+   "tokens": 4004,
+   "cells": 25362
+  },
+  {
+   "i": 222,
+   "source_id": "mp3d_5ZKStnWn8Zo_15",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.8,
+    -3.84,
+    -1.28
+   ],
+   "box_hi": [
+    9.280000000000001,
+    8.96,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 13.119999885559082,
+    "corner": -9.280000000000001,
+    "known_frac_tokens": 0.5909090909090909,
+    "known_frac_cells": 0.5297166356824967
+   },
+   "tokens": 3960,
+   "cells": 17751
+  },
+  {
+   "i": 236,
+   "source_id": "mp3d_ARNzJeq3xxb_01",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -3.52,
+    -6.08,
+    -1.6
+   ],
+   "box_hi": [
+    8.64,
+    7.36,
+    4.8
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -13.119999885559082,
+    "corner": -8.64,
+    "known_frac_tokens": 0.3157894736842105,
+    "known_frac_cells": 0.20099906337808304
+   },
+   "tokens": 3990,
+   "cells": 16015
+  },
+  {
+   "i": 251,
+   "source_id": "mp3d_ARNzJeq3xxb_16",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.48,
+    -8.0,
+    -1.6
+   ],
+   "box_hi": [
+    6.3999999999999995,
+    3.5200000000000005,
+    6.72
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -9.279999732971191,
+    "corner": -11.2,
+    "known_frac_tokens": 0.4444444444444444,
+    "known_frac_cells": 0.4260854483436434
+   },
+   "tokens": 3978,
+   "cells": 17297
+  },
+  {
+   "i": 266,
+   "source_id": "mp3d_UwV83HsGsw3_04",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.8,
+    -7.36,
+    -1.28
+   ],
+   "box_hi": [
+    6.080000000000001,
+    8.0,
+    5.12
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 5.440000057220459,
+    "corner": -6.08,
+    "known_frac_tokens": 0.35294117647058826,
+    "known_frac_cells": 0.27452830188679245
+   },
+   "tokens": 4080,
+   "cells": 13780
+  },
+  {
+   "i": 281,
+   "source_id": "mp3d_UwV83HsGsw3_20",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -7.68,
+    -5.76,
+    -1.6
+   ],
+   "box_hi": [
+    7.04,
+    6.3999999999999995,
+    4.16
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 3.5199999809265137,
+    "corner": -7.68,
+    "known_frac_tokens": 0.21739130434782608,
+    "known_frac_cells": 0.25846849828974955
+   },
+   "tokens": 3933,
+   "cells": 18126
+  },
+  {
+   "i": 296,
+   "source_id": "mp3d_Vt2qJdWjCF2_11",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -3.52,
+    -5.12,
+    -1.6
+   ],
+   "box_hi": [
+    4.159999999999999,
+    5.760000000000001,
+    4.16
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -6.079999923706055,
+    "corner": -5.12,
+    "known_frac_tokens": 0.4117647058823529,
+    "known_frac_cells": 0.4260697989887779
+   },
+   "tokens": 1836,
+   "cells": 8109
+  },
+  {
+   "i": 311,
+   "source_id": "mp3d_WYY7iVyf5p8_05",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.16,
+    -3.52,
+    -1.6
+   ],
+   "box_hi": [
+    4.8,
+    4.159999999999999,
+    3.5199999999999996
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -6.71999979019165,
+    "corner": -4.16,
+    "known_frac_tokens": 0.21428571428571427,
+    "known_frac_cells": 0.17417461482024946
+   },
+   "tokens": 1344,
+   "cells": 6815
+  },
+  {
+   "i": 325,
+   "source_id": "mp3d_WYY7iVyf5p8_19",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -9.600000000000001,
+    -3.52,
+    -1.6
+   ],
+   "box_hi": [
+    9.600000000000001,
+    3.5200000000000005,
+    3.5199999999999996
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 2.880000114440918,
+    "corner": -3.52,
+    "known_frac_tokens": 0.36363636363636365,
+    "known_frac_cells": 0.3549348230912477
+   },
+   "tokens": 2640,
+   "cells": 8055
+  },
+  {
+   "i": 340,
+   "source_id": "mp3d_YFuZgdQ5vWj_11",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -5.44,
+    -5.12,
+    -1.28
+   ],
+   "box_hi": [
+    4.8,
+    7.04,
+    7.04
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 10.5600004196167,
+    "corner": -7.68,
+    "known_frac_tokens": 0.631578947368421,
+    "known_frac_cells": 0.6062311672067769
+   },
+   "tokens": 3952,
+   "cells": 17589
+  },
+  {
+   "i": 355,
+   "source_id": "mp3d_YVUC4YcDtcY_09",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -3.52,
+    -4.8,
+    -1.6
+   ],
+   "box_hi": [
+    4.159999999999999,
+    11.84,
+    6.72
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 7.360000133514404,
+    "corner": -9.280000000000001,
+    "known_frac_tokens": 0.16666666666666666,
+    "known_frac_cells": 0.17923915121391704
+   },
+   "tokens": 4056,
+   "cells": 26155
+  },
+  {
+   "i": 370,
+   "source_id": "mp3d_fzynW3qQPVF_16",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.16,
+    -6.720000000000001,
+    0.0
+   ],
+   "box_hi": [
+    3.5200000000000005,
+    4.8,
+    11.520000000000001
+   ],
+   "floor_z": 0.32000000000000006,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 10.5600004196167,
+    "corner": -10.56,
+    "known_frac_tokens": 0.5,
+    "known_frac_cells": 0.4552211964992207
+   },
+   "tokens": 3888,
+   "cells": 8341
+  },
+  {
+   "i": 385,
+   "source_id": "mp3d_gxdoqLR6rwA_00",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -11.52,
+    -3.2,
+    -0.96
+   ],
+   "box_hi": [
+    -3.2,
+    3.8400000000000007,
+    16.32
+   ],
+   "floor_z": -0.64,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -9.920000076293945,
+    "corner": -11.52,
+    "known_frac_tokens": 0.7272727272727273,
+    "known_frac_cells": 0.8039317123642007
+   },
+   "tokens": 3861,
+   "cells": 15464
+  },
+  {
+   "i": 399,
+   "source_id": "mp3d_jtcxE69GiFV_11",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -5.12,
+    -4.16,
+    0.0
+   ],
+   "box_hi": [
+    7.680000000000001,
+    6.72,
+    7.680000000000001
+   ],
+   "floor_z": 0.32000000000000006,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -7.360000133514404,
+    "corner": -7.68,
+    "known_frac_tokens": 0.6,
+    "known_frac_cells": 0.6922994766634626
+   },
+   "tokens": 4080,
+   "cells": 18726
+  },
+  {
+   "i": 414,
+   "source_id": "mp3d_jtcxE69GiFV_26",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -6.4,
+    -4.8,
+    -0.96
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    6.72,
+    7.999999999999999
+   ],
+   "floor_z": -0.64,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -13.760000228881836,
+    "corner": -9.92,
+    "known_frac_tokens": 0.2222222222222222,
+    "known_frac_cells": 0.0865183390241216
+   },
+   "tokens": 4032,
+   "cells": 18158
+  },
+  {
+   "i": 429,
+   "source_id": "mp3d_pa4otMbVnkk_04",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -5.76,
+    -8.0,
+    -1.6
+   ],
+   "box_hi": [
+    6.3999999999999995,
+    5.44,
+    4.8
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 9.920000076293945,
+    "corner": -6.4,
+    "known_frac_tokens": 0.7368421052631579,
+    "known_frac_cells": 0.8166502705361535
+   },
+   "tokens": 3990,
+   "cells": 16264
+  },
+  {
+   "i": 444,
+   "source_id": "mp3d_pa4otMbVnkk_19",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -10.24,
+    -5.76,
+    -1.28
+   ],
+   "box_hi": [
+    1.92,
+    3.2,
+    8.32
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -3.5199999809265137,
+    "corner": -10.879999999999999,
+    "known_frac_tokens": 0.7368421052631579,
+    "known_frac_cells": 0.7035629212913689
+   },
+   "tokens": 3990,
+   "cells": 19731
+  },
+  {
+   "i": 459,
+   "source_id": "mp3d_pa4otMbVnkk_34",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -4.48,
+    -6.08,
+    -1.28
+   ],
+   "box_hi": [
+    5.12,
+    6.080000000000001,
+    5.76
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 5.440000057220459,
+    "corner": -6.08,
+    "known_frac_tokens": 0.42105263157894735,
+    "known_frac_cells": 0.4471819102261222
+   },
+   "tokens": 3135,
+   "cells": 11852
+  },
+  {
+   "i": 473,
+   "source_id": "mp3d_q9vSo1VnCiC_12",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -7.04,
+    -7.04,
+    -1.28
+   ],
+   "box_hi": [
+    7.04,
+    5.760000000000001,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 9.920000076293945,
+    "corner": -7.04,
+    "known_frac_tokens": 0.75,
+    "known_frac_cells": 0.7136258660508084
+   },
+   "tokens": 3960,
+   "cells": 24248
+  },
+  {
+   "i": 488,
+   "source_id": "mp3d_rqfALeAoiTq_05",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -6.720000000000001,
+    -4.16,
+    -1.6
+   ],
+   "box_hi": [
+    6.72,
+    4.159999999999999,
+    3.5199999999999996
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -4.800000190734863,
+    "corner": -4.16,
+    "known_frac_tokens": 0.38461538461538464,
+    "known_frac_cells": 0.3992452167807618
+   },
+   "tokens": 2184,
+   "cells": 11394
+  },
+  {
+   "i": 503,
+   "source_id": "mp3d_rqfALeAoiTq_22",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -8.32,
+    -4.16,
+    -1.6
+   ],
+   "box_hi": [
+    7.04,
+    4.159999999999999,
+    6.72
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 4.800000190734863,
+    "corner": -4.16,
+    "known_frac_tokens": 0.5384615384615384,
+    "known_frac_cells": 0.5165344267532882
+   },
+   "tokens": 4056,
+   "cells": 18779
+  },
+  {
+   "i": 518,
+   "source_id": "mp3d_wc2JMjhGNzB_12",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -8.32,
+    -4.8,
+    -1.6
+   ],
+   "box_hi": [
+    7.680000000000001,
+    5.44,
+    4.8
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 4.800000190734863,
+    "corner": -5.44,
+    "known_frac_tokens": 0.375,
+    "known_frac_cells": 0.3727422003284072
+   },
+   "tokens": 4000,
+   "cells": 15225
+  },
+  {
+   "i": 533,
+   "source_id": "mp3d_wc2JMjhGNzB_28",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -5.44,
+    -5.44,
+    -0.64
+   ],
+   "box_hi": [
+    8.0,
+    6.72,
+    5.76
+   ],
+   "floor_z": -0.32000000000000006,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -13.119999885559082,
+    "corner": -8.64,
+    "known_frac_tokens": 0.23809523809523808,
+    "known_frac_cells": 0.21177796562411946
+   },
+   "tokens": 3990,
+   "cells": 17745
+  },
+  {
+   "i": 547,
+   "source_id": "mp3d_yqstnuAEVhm_01",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -2.88,
+    -5.76,
+    -1.6
+   ],
+   "box_hi": [
+    2.88,
+    6.3999999999999995,
+    3.5199999999999996
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -2.240000009536743,
+    "corner": -2.88,
+    "known_frac_tokens": 0.5555555555555556,
+    "known_frac_cells": 0.5809099763461806
+   },
+   "tokens": 1368,
+   "cells": 7187
+  },
+  {
+   "i": 562,
+   "source_id": "mp3d_yqstnuAEVhm_19",
+   "domain": "Matterport3D",
+   "box_lo": [
+    -5.76,
+    -4.16,
+    -1.6
+   ],
+   "box_hi": [
+    6.3999999999999995,
+    4.8,
+    4.16
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 2.880000114440918,
+    "corner": -5.76,
+    "known_frac_tokens": 0.21052631578947367,
+    "known_frac_cells": 0.09210121913738346
+   },
+   "tokens": 2394,
+   "cells": 9761
+  },
+  {
+   "i": 577,
+   "source_id": "scannet_scene0025_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -4.16,
+    -3.84,
+    -1.28
+   ],
+   "box_hi": [
+    4.159999999999999,
+    3.8400000000000007,
+    3.84
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 2.240000009536743,
+    "corner": -3.84,
+    "known_frac_tokens": 0.25,
+    "known_frac_cells": 0.1841095890410959
+   },
+   "tokens": 1248,
+   "cells": 5475
+  },
+  {
+   "i": 592,
+   "source_id": "scannet_scene0077_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.84,
+    -2.88,
+    -0.96
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    2.88,
+    4.8
+   ],
+   "floor_z": -0.64,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -1.600000023841858,
+    "corner": -2.88,
+    "known_frac_tokens": 0.6666666666666666,
+    "known_frac_cells": 0.6692932775178527
+   },
+   "tokens": 972,
+   "cells": 4061
+  },
+  {
+   "i": 607,
+   "source_id": "scannet_scene0095_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -4.8,
+    -3.2,
+    -1.6
+   ],
+   "box_hi": [
+    5.44,
+    3.2,
+    2.88
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -4.159999847412109,
+    "corner": -3.2,
+    "known_frac_tokens": 0.3,
+    "known_frac_cells": 0.2913645352669743
+   },
+   "tokens": 1120,
+   "cells": 6068
+  },
+  {
+   "i": 622,
+   "source_id": "scannet_scene0153_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -2.24,
+    -2.56,
+    -1.6
+   ],
+   "box_hi": [
+    2.88,
+    2.5599999999999996,
+    4.16
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -2.240000009536743,
+    "corner": -2.24,
+    "known_frac_tokens": 0.5,
+    "known_frac_cells": 0.46463462289957014
+   },
+   "tokens": 576,
+   "cells": 2559
+  },
+  {
+   "i": 636,
+   "source_id": "scannet_scene0203_01",
+   "domain": "ScanNet",
+   "box_lo": [
+    -4.48,
+    -3.52,
+    -1.28
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    4.8,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 6.71999979019165,
+    "corner": -4.48,
+    "known_frac_tokens": 0.7142857142857143,
+    "known_frac_cells": 0.7541818181818182
+   },
+   "tokens": 1638,
+   "cells": 6875
+  },
+  {
+   "i": 651,
+   "source_id": "scannet_scene0249_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -6.720000000000001,
+    -5.76,
+    -1.6
+   ],
+   "box_hi": [
+    7.36,
+    6.3999999999999995,
+    2.88
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 5.440000057220459,
+    "corner": -6.720000000000001,
+    "known_frac_tokens": 0.36363636363636365,
+    "known_frac_cells": 0.36373267414143196
+   },
+   "tokens": 2926,
+   "cells": 11327
+  },
+  {
+   "i": 666,
+   "source_id": "scannet_scene0307_01",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.52,
+    -4.48,
+    -0.96
+   ],
+   "box_hi": [
+    4.159999999999999,
+    5.12,
+    3.5199999999999996
+   ],
+   "floor_z": -0.64,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 2.880000114440918,
+    "corner": -3.52,
+    "known_frac_tokens": 0.3333333333333333,
+    "known_frac_cells": 0.28550766560601676
+   },
+   "tokens": 1260,
+   "cells": 6914
+  },
+  {
+   "i": 681,
+   "source_id": "scannet_scene0343_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.84,
+    -3.84,
+    -1.28
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    4.4799999999999995,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 3.5199999809265137,
+    "corner": -3.84,
+    "known_frac_tokens": 0.38461538461538464,
+    "known_frac_cells": 0.40030010003334443
+   },
+   "tokens": 1404,
+   "cells": 5998
+  },
+  {
+   "i": 696,
+   "source_id": "scannet_scene0377_01",
+   "domain": "ScanNet",
+   "box_lo": [
+    -4.16,
+    -2.56,
+    -1.28
+   ],
+   "box_hi": [
+    4.159999999999999,
+    2.5599999999999996,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -4.159999847412109,
+    "corner": -4.16,
+    "known_frac_tokens": 0.46153846153846156,
+    "known_frac_cells": 0.39243697478991596
+   },
+   "tokens": 936,
+   "cells": 4760
+  },
+  {
+   "i": 710,
+   "source_id": "scannet_scene0423_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.84,
+    -3.2,
+    -1.6
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    3.8400000000000007,
+    2.24
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 4.159999847412109,
+    "corner": -3.84,
+    "known_frac_tokens": 0.46153846153846156,
+    "known_frac_cells": 0.4466788543570993
+   },
+   "tokens": 858,
+   "cells": 3282
+  },
+  {
+   "i": 725,
+   "source_id": "scannet_scene0435_03",
+   "domain": "ScanNet",
+   "box_lo": [
+    -4.48,
+    -3.52,
+    -1.28
+   ],
+   "box_hi": [
+    5.12,
+    3.5200000000000005,
+    3.84
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 6.079999923706055,
+    "corner": -4.48,
+    "known_frac_tokens": 0.6,
+    "known_frac_cells": 0.5780375370431347
+   },
+   "tokens": 1320,
+   "cells": 6074
+  },
+  {
+   "i": 740,
+   "source_id": "scannet_scene0494_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.52,
+    -3.52,
+    -1.6
+   ],
+   "box_hi": [
+    3.5200000000000005,
+    3.5200000000000005,
+    3.5199999999999996
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -1.600000023841858,
+    "corner": -3.52,
+    "known_frac_tokens": 0.7272727272727273,
+    "known_frac_cells": 0.7506152584085316
+   },
+   "tokens": 968,
+   "cells": 3657
+  },
+  {
+   "i": 755,
+   "source_id": "scannet_scene0558_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.84,
+    -3.2,
+    -1.6
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    3.2,
+    2.88
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 3.5199999809265137,
+    "corner": -3.84,
+    "known_frac_tokens": 0.38461538461538464,
+    "known_frac_cells": 0.3969823100936524
+   },
+   "tokens": 910,
+   "cells": 3844
+  },
+  {
+   "i": 770,
+   "source_id": "scannet_scene0575_02",
+   "domain": "ScanNet",
+   "box_lo": [
+    -4.48,
+    -3.84,
+    -1.28
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    4.4799999999999995,
+    2.5599999999999996
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 4.159999847412109,
+    "corner": -3.84,
+    "known_frac_tokens": 0.46153846153846156,
+    "known_frac_cells": 0.4892431809450634
+   },
+   "tokens": 1092,
+   "cells": 5206
+  },
+  {
+   "i": 784,
+   "source_id": "scannet_scene0595_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -5.12,
+    -3.2,
+    -1.28
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    3.8400000000000007,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -4.159999847412109,
+    "corner": -5.12,
+    "known_frac_tokens": 0.5333333333333333,
+    "known_frac_cells": 0.49078212290502793
+   },
+   "tokens": 1485,
+   "cells": 7160
+  },
+  {
+   "i": 799,
+   "source_id": "scannet_scene0609_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.2,
+    -4.16,
+    -1.6
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    4.8,
+    2.88
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 2.240000009536743,
+    "corner": -3.2,
+    "known_frac_tokens": 0.25,
+    "known_frac_cells": 0.12417648233180276
+   },
+   "tokens": 1176,
+   "cells": 5009
+  },
+  {
+   "i": 814,
+   "source_id": "scannet_scene0645_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -5.12,
+    -5.12,
+    -0.64
+   ],
+   "box_hi": [
+    5.12,
+    5.12,
+    4.4799999999999995
+   ],
+   "floor_z": -0.32000000000000006,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 5.440000057220459,
+    "corner": -5.12,
+    "known_frac_tokens": 0.5,
+    "known_frac_cells": 0.5354775003526591
+   },
+   "tokens": 2048,
+   "cells": 7089
+  },
+  {
+   "i": 829,
+   "source_id": "scannet_scene0655_02",
+   "domain": "ScanNet",
+   "box_lo": [
+    -3.84,
+    -4.16,
+    -1.28
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    4.8,
+    4.4799999999999995
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -6.71999979019165,
+    "corner": -4.16,
+    "known_frac_tokens": 0.21428571428571427,
+    "known_frac_cells": 0.1604523227383863
+   },
+   "tokens": 1638,
+   "cells": 6544
+  },
+  {
+   "i": 844,
+   "source_id": "scannet_scene0678_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -5.12,
+    -6.08,
+    -1.28
+   ],
+   "box_hi": [
+    5.12,
+    6.080000000000001,
+    3.2
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": 1.0,
+    "thr": 5.440000057220459,
+    "corner": -5.12,
+    "known_frac_tokens": 0.5,
+    "known_frac_cells": 0.515655476850426
+   },
+   "tokens": 2128,
+   "cells": 9741
+  },
+  {
+   "i": 858,
+   "source_id": "scannet_scene0693_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -2.88,
+    -2.56,
+    -1.6
+   ],
+   "box_hi": [
+    2.88,
+    3.2,
+    2.88
+   ],
+   "floor_z": -1.28,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -1.600000023841858,
+    "corner": -2.88,
+    "known_frac_tokens": 0.6666666666666666,
+    "known_frac_cells": 0.6888361045130641
+   },
+   "tokens": 567,
+   "cells": 2526
+  },
+  {
+   "i": 873,
+   "source_id": "scannet_scene0700_00",
+   "domain": "ScanNet",
+   "box_lo": [
+    -2.56,
+    -3.52,
+    -0.96
+   ],
+   "box_hi": [
+    3.2,
+    3.5200000000000005,
+    4.16
+   ],
+   "floor_z": -0.64,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -2.240000009536743,
+    "corner": -3.52,
+    "known_frac_tokens": 0.6363636363636364,
+    "known_frac_cells": 0.6231257208765859
+   },
+   "tokens": 792,
+   "cells": 3468
+  },
+  {
+   "i": 888,
+   "source_id": "scannetpp_21d970d8de",
+   "domain": "ScanNet++",
+   "box_lo": [
+    -5.12,
+    -4.48,
+    -1.28
+   ],
+   "box_hi": [
+    5.12,
+    5.12,
+    3.84
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": 1.0,
+    "thr": 4.800000190734863,
+    "corner": -4.48,
+    "known_frac_tokens": 0.4666666666666667,
+    "known_frac_cells": 0.4520020800832033
+   },
+   "tokens": 1920,
+   "cells": 9615
+  },
+  {
+   "i": 903,
+   "source_id": "scannetpp_5eb31827b7",
+   "domain": "ScanNet++",
+   "box_lo": [
+    -3.84,
+    -2.24,
+    -1.28
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    1.5999999999999996,
+    3.2
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -4.159999847412109,
+    "corner": -3.84,
+    "known_frac_tokens": 0.4166666666666667,
+    "known_frac_cells": 0.4021978021978022
+   },
+   "tokens": 504,
+   "cells": 3185
+  },
+  {
+   "i": 918,
+   "source_id": "scannetpp_b0a08200c9",
+   "domain": "ScanNet++",
+   "box_lo": [
+    -3.2,
+    -1.92,
+    -1.28
+   ],
+   "box_hi": [
+    3.8400000000000007,
+    1.92,
+    3.84
+   ],
+   "floor_z": -0.96,
+   "half": {
+    "axis": 1,
+    "sign": -1.0,
+    "thr": -2.880000114440918,
+    "corner": -1.92,
+    "known_frac_tokens": 0.16666666666666666,
+    "known_frac_cells": 0.06686332350049164
+   },
+   "tokens": 528,
+   "cells": 3051
+  },
+  {
+   "i": 933,
+   "source_id": "scannetpp_fb5a96b1a2",
+   "domain": "ScanNet++",
+   "box_lo": [
+    -3.84,
+    -3.84,
+    -0.96
+   ],
+   "box_hi": [
+    4.4799999999999995,
+    4.4799999999999995,
+    4.16
+   ],
+   "floor_z": -0.64,
+   "half": {
+    "axis": 0,
+    "sign": -1.0,
+    "thr": -4.800000190734863,
+    "corner": -3.84,
+    "known_frac_tokens": 0.38461538461538464,
+    "known_frac_cells": 0.3765094882116159
+   },
+   "tokens": 1352,
+   "cells": 6956
+  }
+ ]
+}

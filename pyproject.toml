@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaussiandit"
+version = "1.0.0"
+description = "GaussianDiT: a Gaussian-splat scene VAE and a flow-matching DiT for whole indoor scenes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+# torch, flash-attn, spconv, torch-scatter and gsplat are CUDA builds: install them first (INSTALL.md)
+dependencies = ["numpy>=1.24", "scipy>=1.10", "Pillow>=10", "lpips>=0.1.4", "timm>=0.9", "addict>=2.4",
+                "huggingface_hub>=0.24", "safetensors>=0.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

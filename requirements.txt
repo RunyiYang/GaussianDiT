@@ -1,0 +1,20 @@
+# GaussianDiT: Python dependencies (Python 3.10, Linux x86_64), versions of the environment that trained and
+# evaluated the paper models. Install the CUDA builds first (INSTALL.md), then: pip install -r requirements.txt
+#   torch==2.5.1+cu121 torchvision==0.20.1+cu121   (--index-url https://download.pytorch.org/whl/cu121)
+#   flash-attn==2.7.4.post1                         (prebuilt wheel, see INSTALL.md)
+#   spconv-cu121==2.3.8 cumm-cu121==0.7.11
+#   torch-scatter==2.1.2+pt25cu121                  (-f https://data.pyg.org/whl/torch-2.5.0+cu121.html)
+numpy==2.2.6
+scipy==1.15.3          # FID (matrix square root), Chamfer distance (cKDTree)
+pillow==12.2.0
+gsplat==1.5.3          # rasterizer; compiles its CUDA kernels on first use (needs nvcc + a host compiler)
+ninja==1.13.0          # JIT build of gsplat
+jaxtyping==0.3.7       # gsplat
+rich==15.0.0           # gsplat
+einops==0.8.2          # flash-attn
+timm==1.0.27           # Chorus (PTv3: DropPath)
+addict==2.4.0          # Chorus (Point dict)
+lpips==0.1.4           # LPIPS-alex (validation / evaluation metric)
+huggingface_hub==1.22.0  # from_pretrained: models from the Hugging Face Hub
+safetensors==0.8.0     # model weights
+pytest==9.1.1          # tests (optional)

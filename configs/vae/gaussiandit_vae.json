@@ -1,0 +1,148 @@
+{
+ "lattice": {
+  "origin": [
+   -5.12,
+   -5.12,
+   -1.28
+  ],
+  "root_size": 2.56,
+  "tile_roots": [
+   4,
+   4,
+   2
+  ],
+  "max_depth": 5,
+  "halo_depth": 1
+ },
+ "chorus": {
+  "checkpoint": "checkpoints/chorus/lang-dino-enc-pretrain-scan-ppv2-mp3d-mcmc.pth",
+  "checkpoint_sha256": "c2a202ece7ba834d7098255fa5d2658646c6f33d32d9466d5f5bc61222db4061",
+  "revision": "ba0cee2cd18a9cd847fd2de4e609b74e09d11b5d",
+  "channels": [
+   48,
+   96,
+   192,
+   384,
+   512
+  ],
+  "enable_flash": true
+ },
+ "visit": {
+  "views_per_region": 2,
+  "render_size": 128,
+  "fov_deg": 60.0,
+  "elevation": [
+   -20.0,
+   70.0
+  ],
+  "grid_size": 0.02,
+  "max_grid_points": 1600000
+ },
+ "render_loss": {
+  "dssim": 0.2,
+  "alpha": 0.5,
+  "depth": 0.1
+ },
+ "dense": {
+  "latent": 512,
+  "cell_depth": 3,
+  "k_cap": 16,
+  "fine_factor": 2,
+  "eff_opacity": 0.01,
+  "head_dim": 64,
+  "enc_point": 128,
+  "enc_width": 512,
+  "enc_queries": 4,
+  "enc_xattn": 2,
+  "enc_window_layers": 4,
+  "trunk_width": 768,
+  "trunk_layers": 8,
+  "pt_width": 512,
+  "pt_layers": 6,
+  "ft_width": 384,
+  "ft_layers": 4,
+  "at_layers": 6,
+  "joint_layers": 2,
+  "slot_width": 192,
+  "grid_window": 8,
+  "serial_window": 1024,
+  "max_scale_log2": 7.0,
+  "dense_margin": 1,
+  "far_empty": 0.02,
+  "cell_budget": 20480,
+  "regions_per_visit": 16,
+  "region_alpha": 0.5,
+  "fp8": 0.02,
+  "fp2": 0.02,
+  "noise_tau": 0.5,
+  "noise_ramp": [
+   2000,
+   20000
+  ],
+  "mask_max": 0.5,
+  "mask_ramp": [
+   20000,
+   25000
+  ],
+  "pred_mask_prob": 0.3,
+  "pred_mask_start": 105000,
+  "union_from": 3000,
+  "structure_steps": 100000,
+  "s_attrs": true,
+  "app_ramp": 2000,
+  "threshold8": 0.0,
+  "threshold2": 0.0,
+  "members_cap": 64,
+  "w_occ8": 1.0,
+  "w_occ2": 1.0,
+  "w_k": 0.5,
+  "w_param": 1.0,
+  "w_render": 1.0,
+  "pos_weight": 2.0
+ },
+ "optim": {
+  "lr": 0.0002,
+  "backbone_lr_scale": 0.1,
+  "weight_decay": 0.01,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "grad_clip": 1.0,
+  "ema": 0.999
+ },
+ "schedule": {
+  "total_updates": 350000,
+  "warmup": 1000,
+  "backbone_frozen": 20000,
+  "backbone_warmup": 2000,
+  "decay_at": 290000,
+  "decay": 0.1
+ },
+ "validation": {
+  "every": 25000,
+  "panel_every": 2000,
+  "panel_sources_per_domain": 2,
+  "region_views_per_source": 32,
+  "scene_views_per_source": 8,
+  "scene_size": [
+   384,
+   288
+  ]
+ },
+ "data": {
+  "train_manifest": "data/manifests/train.jsonl",
+  "val_manifest": "data/manifests/val.jsonl",
+  "domain_probabilities": {
+   "ARKitScenes": 0.09180860838221783,
+   "Hypersim": 0.1957735529012651,
+   "InteriorGS": 0.1766909322213584,
+   "Matterport3D": 0.34009470633967065,
+   "Replica": 0.0022616439324333877,
+   "ScanNet": 0.10064315499328574,
+   "ScanNet++": 0.09272740122976889
+  }
+ },
+ "world_size": 4,
+ "seed": 20261002
+}
